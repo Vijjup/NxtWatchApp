@@ -1,0 +1,10 @@
+.adf {
+  background-color: #606060;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  padding: 2vh 2vw;
+  color: #616e7c;
+  font-size: 15px;
+}
